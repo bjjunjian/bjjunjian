@@ -1,0 +1,21 @@
+<svg width="1200" height="630" viewBox="0 0 1200 630" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <rect x="72" y="72" width="1056" height="486" rx="44" fill="rgba(255,255,255,0.72)"/>
+  <rect x="124" y="145" width="112" height="112" rx="30" fill="url(#logo)"/>
+  <circle cx="180" cy="201" r="32" fill="#fff" fill-opacity="0.9"/>
+  <path d="M158 209C158 194.641 169.641 183 184 183H196V195H184C176.82 195 171 200.82 171 208C171 215.18 176.82 221 184 221H196V209H185V198H209V234H184C169.641 234 158 222.359 158 208V209Z" fill="#1C8CFF"/>
+  <text x="280" y="206" fill="#172033" font-size="62" font-family="Avenir Next, sans-serif" font-weight="700">Beijing Junjian Technology</text>
+  <text x="280" y="286" fill="#4F5E77" font-size="34" font-family="Avenir Next, sans-serif">Global mobile app and game delivery, operations, and monetization</text>
+  <text x="124" y="412" fill="#172033" font-size="44" font-family="Avenir Next, sans-serif" font-weight="600">R&amp;D  •  Managed Operations  •  Global Compliance  •  Growth</text>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1142" y2="630" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#EAF5FF"/>
+      <stop offset="0.5" stop-color="#FFF8E8"/>
+      <stop offset="1" stop-color="#EEFFF7"/>
+    </linearGradient>
+    <linearGradient id="logo" x1="136" y1="133" x2="223" y2="245" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#1C8CFF"/>
+      <stop offset="1" stop-color="#7AD5AB"/>
+    </linearGradient>
+  </defs>
+</svg>
